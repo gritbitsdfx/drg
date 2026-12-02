@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRG Optical — Punchy Editorial Optometry in Tokai</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="43868133a078b63a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#536500',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B8D935',
+        'on-primary-container': '#171E00',
+        'secondary': '#576425',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D7E799',
+        'on-secondary-container': '#5B6828',
+        'tertiary': '#6D538B',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#DEBFFF',
+        'on-tertiary-container': '#644A82',
+        'surface': '#FAFBE9',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F5E3',
+        'surface-container': '#EFEFDD',
+        'surface-container-high': '#E9E9D8',
+        'on-surface': '#1A1D12',
+        'on-surface-variant': '#454935',
+        'outline': '#757963',
+        'outline-variant': '#C5C9B0',
+        'inverse-surface': '#2F3126',
+        'inverse-on-surface': '#F1F2E0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2E6B3E',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['60px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-inverse-surface text-inverse-on-surface border-b border-outline">
+    <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+      <span class="font-label text-label-sm uppercase text-primary-container" data-design-text-token="label-sm">Tokai Village Centre • Est. 2011</span>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="tel:021-7128069" class="font-body text-body-sm text-inverse-on-surface hover:text-primary-container transition-colors duration-state-change" data-design-text-token="body-sm">Call 021-712 8069</a>
+        <span class="hidden sm:inline font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Mon–Fri 9am–5pm • Sat 9am–1pm</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl h-[76px] flex items-center justify-between gap-gutter-lg">
+      <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+          <span class="font-display text-title-md" data-design-text-token="title-md">D</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-title-md text-on-surface leading-none" data-design-text-token="title-md">DRG OPTICAL</span>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Independent Optometry</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#practice" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">The Practice</a>
+        <a href="#optometrist" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Meet Dev</a>
+        <a href="#services" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+        <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Visit &amp; Book</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Book Appointment</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="#practice" class="py-gutter-sm font-label text-label-lg text-on-surface border-b border-outline-variant" data-design-text-token="label-lg">The Practice</a>
+        <a href="#optometrist" class="py-gutter-sm font-label text-label-lg text-on-surface border-b border-outline-variant" data-design-text-token="label-lg">Meet Dev</a>
+        <a href="#services" class="py-gutter-sm font-label text-label-lg text-on-surface border-b border-outline-variant" data-design-text-token="label-lg">Services</a>
+        <a href="#contact" class="py-gutter-sm font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Visit &amp; Book</a>
+        <a href="#contact" class="mt-gutter-sm inline-flex items-center justify-center h-12 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg" data-design-text-token="label-lg">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Punchy Hero Section -->
+    <section id="hero" class="py-section-sm lg:py-section-lg bg-surface">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl grid lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+          <span data-component-id="badge-status-inverse" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-inverse-surface text-inverse-on-surface">
+            <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">14 Years in Tokai • Boutique Eye Care</span>
+          </span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+            Sharp vision,
+            <span class="inline-block bg-primary-container text-on-primary-container px-gutter-sm rounded-sm">with time &amp; heart.</span>
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            Independent optometry in Tokai Village Centre. Unhurried clinical exams, curated eyewear styling, and holistic iridology led by Devlatha Ramphal.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-3 h-12 pl-7 pr-3 rounded-full bg-inverse-surface text-inverse-on-surface font-label text-label-lg transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+              <span data-design-text-token="label-lg">Book Appointment</span>
+              <span class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">arrow_forward</span>
+              </span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low active:scale-[0.98]">
+              <span data-design-text-token="label-lg">Explore Services</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento Hero Visual Stack -->
+        <div class="lg:col-span-6 grid grid-cols-12 gap-gutter-md items-stretch">
+          <div class="col-span-12 rounded-2xl overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3atWELQJGi6OZWwV7HQ5dPWAp0wuFEggr9V-M1puVGHNHFkam6AHFk4ThegaNv_QqAvNN_KAfEf5gHMYbMT3Q3kIYg_E0a1phNZSsZeIfU5yP63rH-4qDvpfk27Qrp_NiF9f-rEES3K5ZONDxOB843twK5PqhZ60gqhX3rYQUjwTSC2z5rLNAJtbJGyaSd1rh_3ICCeVH4E3phkK9eT3LEB9iBozP-iE_hpS1g2sEs-XYhyy9Go37T3fpDWdg5Q" alt="Handcrafted optical frames displayed on warm travertine stone in DRG Optical boutique" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="40174c0c23a2b3f3===../../images/hero_boutique_eyewear.jpg">
+          </div>
+
+          <div class="col-span-6 sm:col-span-4 rounded-xl bg-inverse-surface text-inverse-on-surface p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span class="font-display text-headline-md text-primary-container tabular-nums" data-design-text-token="headline-md">14+</span>
+            <span class="font-body text-body-sm text-inverse-on-surface" data-design-text-token="body-sm">Years serving Tokai families</span>
+          </div>
+
+          <div class="col-span-6 sm:col-span-4 rounded-xl bg-primary-container text-on-primary-container p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span class="font-display text-headline-md text-on-primary-container tabular-nums" data-design-text-token="headline-md">25+</span>
+            <span class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Years clinical optometry</span>
+          </div>
+
+          <div class="col-span-12 sm:col-span-4 rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">spa</span>
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Holistic Iridology</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Chartreuse Highlight Strip -->
+    <section aria-label="Practice highlights" class="bg-primary-container text-on-primary-container border-y border-outline-variant">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Glaucoma Screening</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Fundus Photography</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Independent Eyewear</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Contact Lens Aftercare</span>
+        <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Qualified Iridology</span>
+      </div>
+    </section>
+
+    <!-- The Practice — High-Contrast Dark Botanical Section -->
+    <section id="practice" class="py-section-sm lg:py-section-lg bg-inverse-surface text-inverse-on-surface">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-primary-container" data-design-text-token="label-sm">The Practice</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-inverse-on-surface text-balance" data-design-text-token="headline-lg">
+              Independent, leafy, and unhurried — eye care built around you.
+            </h2>
+          </div>
+          <p class="lg:col-span-5 font-body text-body-lg text-secondary-container text-pretty" data-design-text-token="body-lg">
+            Nestled in Tokai Village Centre, we trade rushed retail turnover for continuity, clinical precision, and honest frame styling.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full rounded-xl bg-surface text-on-surface p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <header class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </div>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">01 • Clinical</span>
+            </header>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Highest Standard of Care</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Thorough diagnostics including glaucoma screening, fundus photography, and tailored visual solutions.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-primary-container text-on-primary-container p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <header class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-full bg-inverse-surface text-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">eyeglasses</span>
+              </div>
+              <span class="font-label text-label-sm uppercase text-on-primary-container" data-design-text-token="label-sm">02 • Curation</span>
+            </header>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-primary-container" data-design-text-token="title-lg">Personal Frame Advice</h3>
+              <p class="font-body text-body-md text-on-primary-container text-pretty" data-design-text-token="body-md">Boutique frame curation with honest, face-shape and lifestyle-led styling — zero sales pressure.</p>
+            </div>
+          </article>
+
+          <article class="h-full rounded-xl bg-surface text-on-surface p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <header class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+              </div>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">03 • Family</span>
+            </header>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Family Visual Needs</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">From a child’s first pair of spectacles to multifocal and contact lens care for every generation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Optometrist Section -->
+    <section id="optometrist" class="py-section-sm lg:py-section-lg bg-surface">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl grid lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-primary-container p-gutter-md shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBIP83LyfvMpX2sCouEMez72FtrTGegdlgfX3gc57bGTz6qk5jg8P22xgcp8riNYITAPXt35_tvr7ItXiq8AfhvVkHpAs-wetZ4vASFkZwcsIy1LGazI-UHtnKCY7o_hBfM3L5nNTA4Q8zcttEC7zZuKwO9lSZmKIkse7bxCI_eBkMnoVoktMWIvjxjmfl1k7UeVxQQcdvZZEReJLOxjp7Pag8udTJUEsVIzQuqpApeXAzwz8DqTPz0Es" alt="Devlatha Ramphal — Principal Optometrist and Iridologist at DRG Optical" class="w-full aspect-[3/4] object-cover object-top rounded-xl bg-surface-container-lowest" data-stitch-original-src="734558354de86c26===../../uploads/dev-a5b718.jpg">
+            <div class="mt-gutter-md rounded-xl bg-inverse-surface text-inverse-on-surface px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-lg text-inverse-on-surface" data-design-text-token="label-lg">Devlatha Ramphal</span>
+                <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">B.Optom (UKZN) • Iridologist</span>
+              </div>
+              <span data-component-id="badge-dot-inverse" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Principal Optometrist" class="w-3 h-3 rounded-full bg-primary-container shrink-0"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">The Optometrist</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Meet Dev</h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md max-w-prose">
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              DRG Optical is owned and managed by <strong class="font-semibold text-on-surface">Devlatha Ramphal</strong>, a UKZN graduate with a Bachelor of Optometry and over 25 years of clinical experience. After building her career in Durban, Dev relocated to Cape Town to establish a practice rooted in community and care.
+            </p>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Her boutique practice in Tokai Village Centre is a trusted destination for families and patients seeking a holistic approach. As a qualified <strong class="font-semibold text-on-surface">Iridologist</strong>, Dev integrates iris analysis to support systemic wellness alongside visual function.
+            </p>
+          </div>
+
+          <blockquote class="rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm shadow-sm">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">format_quote</span>
+            <p class="font-headline text-title-lg text-on-surface text-pretty" data-design-text-token="title-lg">
+              “Eye care is Dev’s passion, and DRG Optical is her vision for quality, unhurried care.”
+            </p>
+            <footer class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Devlatha Ramphal • Founder</footer>
+          </blockquote>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-md flex flex-col gap-1">
+              <span class="font-headline text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">25+ Years</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Clinical practice &amp; dispensing</span>
+            </div>
+            <div class="rounded-xl bg-inverse-surface text-inverse-on-surface p-gutter-md flex flex-col gap-1">
+              <span class="font-headline text-title-lg text-primary-container" data-design-text-token="title-lg">B.Optom (UKZN)</span>
+              <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Qualified Iridologist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Services Section -->
+    <section id="services" class="py-section-sm lg:py-section-lg bg-surface-container-lowest border-y border-outline-variant">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Services</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Comprehensive, careful, completely personal.
+            </h2>
+          </div>
+
+          <!-- Interactive Category Filter Pills -->
+          <div class="flex flex-wrap gap-gutter-sm" role="tablist" aria-label="Filter services">
+            <button type="button" data-filter="all" class="service-filter-btn h-10 px-5 rounded-full bg-inverse-surface text-inverse-on-surface font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">All</span>
+            </button>
+            <button type="button" data-filter="clinical" class="service-filter-btn h-10 px-5 rounded-full border border-outline-variant bg-surface text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low">
+              <span data-design-text-token="label-lg">Clinical</span>
+            </button>
+            <button type="button" data-filter="eyewear" class="service-filter-btn h-10 px-5 rounded-full border border-outline-variant bg-surface text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low">
+              <span data-design-text-token="label-lg">Eyewear</span>
+            </button>
+            <button type="button" data-filter="holistic" class="service-filter-btn h-10 px-5 rounded-full border border-outline-variant bg-surface text-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low">
+              <span data-design-text-token="label-lg">Iridology</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-category="clinical" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">01</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">clinical_notes</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Comprehensive Eye Examinations</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Glaucoma testing, fundus photography, and detailed assessment of visual function and ocular health.</p>
+            </div>
+            <a href="#contact" data-book-service="Comprehensive Eye Examination" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Book exam</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-category="eyewear" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">02</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">eyeglasses</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Frame &amp; Lens Selection</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Curated independent eyewear with expert guidance on lenses, coatings, and everyday lifestyle fit.</p>
+            </div>
+            <a href="#contact" data-book-service="Frame Selection &amp; Styling" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Book styling</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-category="clinical" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">03</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">remove_red_eye</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Contact Lens Fitting &amp; Aftercare</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Personalised fitting, handling guidance, and ongoing assessments for comfortable, healthy lens wear.</p>
+            </div>
+            <a href="#contact" data-book-service="Contact Lens Fitting &amp; Aftercare" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Book fitting</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-category="eyewear" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">04</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">wb_sunny</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Spectacles &amp; Prescription Sunglasses</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Precise dispensing, trusted optical labs, and careful fitting for sharp, effortless everyday vision.</p>
+            </div>
+            <a href="#contact" data-book-service="Frame Selection &amp; Styling" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Enquire now</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-category="eyewear" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">05</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">build</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Frame Adjustments &amp; Repairs</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">On-site ultrasonic cleaning, alignment adjustments, and minor repairs to keep your frames comfortable.</p>
+            </div>
+            <a href="#contact" data-book-service="Frame Adjustment or Repair" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Book repair</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article data-category="holistic" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="service-card h-full rounded-xl border border-outline-variant bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg">
+                  <span data-design-text-token="label-lg">06</span>
+                </span>
+                <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">spa</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Iridology Examinations</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">One-hour diagnostic session using a specialised iris camera for holistic insights into systemic wellness.</p>
+            </div>
+            <a href="#contact" data-book-service="Iridology Examination (1 hour)" class="book-service-link inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Book iridology</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Appointment Booking Section -->
+    <section id="contact" class="py-section-sm lg:py-section-lg bg-surface">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl grid lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">Visit &amp; Book</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Book your unhurried visit in Tokai.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Request an appointment online or call our reception directly. Every booking is confirmed personally.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-inverse-surface text-inverse-on-surface p-gutter-lg flex flex-col gap-gutter-md shadow-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-lg text-inverse-on-surface" data-design-text-token="label-lg">Tokai Village Centre</span>
+                <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Block A, Unit D1, Cnr Tokai &amp; Vans Rd, Tokai 7945</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              </span>
+              <div class="flex flex-col">
+                <a href="tel:021-7128069" class="font-label text-label-lg text-primary-container underline" data-design-text-token="label-lg">021-712 8069</a>
+                <a href="mailto:drgoptical@telkomsa.net" class="font-body text-body-sm text-secondary-container underline" data-design-text-token="body-sm">drgoptical@telkomsa.net</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-lg text-inverse-on-surface" data-design-text-token="label-lg">Opening Hours</span>
+                <span class="font-body text-body-sm text-secondary-container" data-design-text-token="body-sm">Mon–Fri: 9:00am – 5:00pm • Sat: 9:00am – 1:00pm</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-outline flex flex-wrap gap-gutter-sm">
+              <a href="https://maps.app.goo.gl/xKBBdRapdCxWohPo9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 h-11 px-5 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg transition-transform duration-state-change hover:scale-[1.02]">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg">Get Directions</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="booking-form" class="rounded-2xl border border-outline-variant bg-surface-container-lowest p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-outline-variant">
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Request an Appointment</h3>
+              <span class="font-label text-label-sm uppercase text-primary shrink-0 whitespace-nowrap" data-design-text-token="label-sm">Direct Reply</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Full name</span>
+                <input id="booking-name" type="text" required placeholder="Your full name" class="w-full h-12 rounded-md border border-outline-variant bg-surface px-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary-container outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Phone number</span>
+                <input id="booking-phone" type="tel" inputmode="tel" required placeholder="021 000 0000" class="w-full h-12 rounded-md border border-outline-variant bg-surface px-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary-container outline-none">
+              </label>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email address</span>
+                <input id="booking-email" type="email" inputmode="email" required placeholder="you@example.com" class="w-full h-12 rounded-md border border-outline-variant bg-surface px-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary-container outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Preferred date</span>
+                <input id="booking-date" type="date" class="w-full h-12 rounded-md border border-outline-variant bg-surface px-gutter-md font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container outline-none">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Service needed</span>
+              <select id="booking-service" required class="w-full h-12 rounded-md border border-outline-variant bg-surface px-gutter-md font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container outline-none">
+                <option value>Select a service</option>
+                <option value="Comprehensive Eye Examination">Comprehensive Eye Examination</option>
+                <option value="Frame Selection &amp; Styling">Frame Selection &amp; Styling</option>
+                <option value="Contact Lens Fitting &amp; Aftercare">Contact Lens Fitting &amp; Aftercare</option>
+                <option value="Iridology Examination (1 hour)">Iridology Examination (1 hour)</option>
+                <option value="Frame Adjustment or Repair">Frame Adjustment or Repair</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Notes (optional)</span>
+              <textarea id="booking-message" rows="3" placeholder="Tell us about your visual needs or preferred time of day..." class="w-full rounded-md border border-outline-variant bg-surface p-gutter-md font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary-container outline-none resize-none"></textarea>
+            </label>
+
+            <div class="pt-gutter-sm flex flex-col gap-gutter-sm">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full h-12 rounded-full bg-primary-container text-on-primary-container font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-transform duration-state-change ease-state-change hover:scale-[1.01] active:scale-[0.99]">
+                <span data-design-text-token="label-lg">Submit Booking Request</span>
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">north_east</span>
+              </button>
+              <p id="booking-status" class="hidden font-body text-body-sm text-success text-center" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Signature Chartreuse Footer -->
+  <footer class="bg-primary-container text-on-primary-container border-t border-outline-variant">
+    <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl py-section-sm grid md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-inverse-surface text-primary-container inline-flex items-center justify-center">
+            <span class="font-display text-title-md" data-design-text-token="title-md">D</span>
+          </div>
+          <span class="font-display text-title-md" data-design-text-token="title-md">DRG OPTICAL</span>
+        </div>
+        <p class="font-headline text-title-lg max-w-xs" data-design-text-token="title-lg">Look and see your best.</p>
+        <p class="font-body text-body-sm max-w-sm" data-design-text-token="body-sm">
+          Independent optometry in Tokai Village Centre. Quality eye care, with time and heart — serving the Southern Suburbs for 14 years.
+        </p>
+      </div>
+
+      <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Practice</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Block A, Unit D1</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Tokai Village Centre</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Cnr Tokai &amp; Vans Rd</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Tokai 7945</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Contact</span>
+          <a href="tel:021-7128069" class="font-body text-body-sm underline" data-design-text-token="body-sm">021-712 8069</a>
+          <a href="mailto:drgoptical@telkomsa.net" class="font-body text-body-sm underline" data-design-text-token="body-sm">drgoptical@telkomsa.net</a>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Mon–Fri 9am–5pm</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Sat 9am–1pm</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Services</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Eye Examinations</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Contact Lenses</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Iridology</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Repairs &amp; Adjustments</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-outline-variant">
+      <div class="mx-auto max-w-[1280px] px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">© 2026 DRG OPTICAL • Independent Optometry • Tokai, Cape Town</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Crafted with time and heart</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var filterButtons = document.querySelectorAll('.service-filter-btn');
+      var serviceCards = document.querySelectorAll('.service-card');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            b.classList.remove('bg-inverse-surface', 'text-inverse-on-surface');
+            b.classList.add('border', 'border-outline-variant', 'bg-surface', 'text-on-surface');
+          });
+          btn.classList.add('bg-inverse-surface', 'text-inverse-on-surface');
+          btn.classList.remove('border', 'border-outline-variant', 'bg-surface', 'text-on-surface');
+
+          serviceCards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var serviceSelect = document.getElementById('booking-service');
+      document.querySelectorAll('.book-service-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var svc = link.getAttribute('data-book-service');
+          if (serviceSelect && svc) {
+            serviceSelect.value = svc;
+          }
+        });
+      });
+
+      var form = document.getElementById('booking-form');
+      var statusEl = document.getElementById('booking-status');
+      if (form && statusEl) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          statusEl.textContent = "Thank you — we'll contact you shortly from 021-712 8069 to confirm your appointment.";
+          statusEl.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
