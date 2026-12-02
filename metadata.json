@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "DRG Optical",
+  "description": "Independent optometry and holistic iridology practice in Tokai Village Centre, Cape Town, led by Devlatha Ramphal.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
